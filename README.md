@@ -236,6 +236,25 @@ python run_muse.py update \
 
 Only labels present in the supplied cumulative training file are available to the next round.
 
+## Round-wise candidate-space design
+
+MUSE supports an explicit candidate pool for each closed-loop round. In the LKADH example, the search scope is progressively adjusted using only the experimental information available before candidate selection in that round.
+
+| Round | Search emphasis |
+|---:|---|
+| 1 | Broad exploration of the predefined multi-site sequence landscape |
+| 2 | Feedback-informed prioritization of residue families supported by the first experimental update |
+| 3 | Focused evaluation of mutation patterns enriched across the preceding rounds |
+| 4 | Local refinement around high-priority sequence neighborhoods identified by accumulated evidence |
+
+The corresponding pool files are stored under:
+
+```text
+data/LKADH/candidate_pools/
+```
+
+Candidate-space definitions are kept separate from the surrogate model and acquisition function, allowing the search scope to be revised without changing the core MUSE implementation. Variants already evaluated before a round are excluded from that round's available set.
+
 ## Structural proximity in Phi
 
 Edit a configuration file:
