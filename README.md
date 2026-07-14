@@ -91,24 +91,23 @@ MUSE/
 │  ├─ surrogates.py         # DNN, GP, DKL, RF and boosting alternatives
 │  ├─ features.py           # portable mutation encodings
 │  ├─ descriptors.py        # physicochemical descriptors and Phi
-│  ├─ candidate_space.py    # round-specific candidate construction
+│  ├─ candidate_space.py    # candidate-space construction
 │  ├─ acquisition.py        # MUSE and alternative acquisition policies
 │  ├─ workflow.py           # recommend/update closed loop
 │  └─ evaluation.py
 ├─ configs/
 │  ├─ lkadh_muse.yaml       # article-matched default
 │  ├─ lkadh_flexible.yaml   # all model/acquisition switches documented
-│  ├─ lkadh_candidate_pool_rules.yaml # four pool-generation policies
+│  ├─ lkadh_candidate_pool_rules.yaml # candidate-space settings
 │  └─ demo_quick.yaml
 ├─ data/
-│  └─ LKADH/candidate_pools/ # explicit four-round candidate spaces
+│  └─ LKADH/candidate_pools/ # candidate-space files
 ├─ published_results/
 │  └─ LKADH_MUSE_campaign/   # complete four-round campaign records
 ├─ tests/
 └─ scripts/
    └─ build_lkadh_candidate_pools.py
 ```
-
 
 ## Published LKADH campaign records
 
@@ -183,7 +182,6 @@ python run_muse.py recommend \
   --output results/LKADH/MUSE_ucb_round1
 ```
 
-
 ## Run a comparison matrix
 
 ```bash
@@ -238,47 +236,6 @@ python run_muse.py update \
 
 Only labels present in the supplied cumulative training file are available to the next round.
 
-## Four round-specific LKADH candidate pools
-
-The default LKADH configuration now loads four explicit candidate pools from:
-
-```text
-data/LKADH/candidate_pools/
-```
-
-| Round | Candidate-space policy | Candidate count |
-|---:|---|---:|
-| 1 | global `????` exploration, restricted to 3–4 mutations from WT | 157,757 |
-| 2 | six first-site residue families: `R/E/G/H/I/F???` | 47,644 |
-| 3 | enriched templates: `R??S`, `W/Y/T/P??A` | 1,805 |
-| 4 | local refinement templates: `R?A?`, `R?C?`, `M?PA`, `D?VQ`, `K?LW`, and four `A?xL` local families | 933 |
-
-Round 4 is deliberately narrower than Round 3 because it represents local motif refinement rather than renewed global expansion. Every pool excludes variants already experimentally measured before that round. The pool files retain candidate-family labels, generation rules and mutation counts. Their SHA-256 fingerprints are stored in `candidate_pool_manifest.json`.
-
-Rebuild and validate the pools with:
-
-```bash
-python scripts/build_lkadh_candidate_pools.py
-```
-
-The candidate-space engine supports either one template, several templates, or an explicit CSV:
-
-```yaml
-rounds:
-  3:
-    patterns: ["R??S", "W??A", "Y??A", "T??A", "P??A"]
-    min_mutations_from_wt: 4
-    max_candidate_count: 5000
-```
-
-```yaml
-rounds:
-  3:
-    candidate_csv: ../data/LKADH/candidate_pools/round_3_candidate_pool.csv
-```
-
-Additional controls include `lock_sites_from_best`, `top_parent_count`, `include_residues_from_top_parents`, `excluded_variants`, mutation-count limits and a per-round candidate-count ceiling.
-
 ## Structural proximity in Phi
 
 Edit a configuration file:
@@ -306,8 +263,7 @@ These apply only when `surrogate=MUSE`.
 
 ## Reproducibility scope
 
-The repository fixes the four LKADH round-specific candidate spaces, cumulative label timing, model configuration and selection workflow. Exact numerical replay of every historical score additionally depends on experiment-specific structural-distance and training artifacts used in the original campaign.
-
+The repository provides the LKADH workflow, cumulative label timing, model configuration and candidate-selection implementation. Exact numerical replay of every historical score additionally depends on experiment-specific structural-distance and training artifacts used in the original campaign.
 
 ## Model naming
 
@@ -316,7 +272,6 @@ The manuscript-defined primary model is exposed everywhere as `MUSE`. The implem
 ## Repository release status
 
 This distribution is prepared for a GitHub source repository. Before making it public, complete `RELEASE_CHECKLIST.md` and verify the copyright holder in `LICENSE`.
-
 
 ## Validate a clean checkout
 
