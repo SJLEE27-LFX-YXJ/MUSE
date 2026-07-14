@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use MUSE, cite this software and the associated manuscript or article."
+title: "MUSE: Mutation-guided Uncertainty-aware Search for protein engineering"
+type: software
+authors:
+  - family-names: Li
+    given-names: Fengxi
+  - family-names: Yu
+    given-names: Xinjia
+  - family-names: Xie
+    given-names: Shenhan
+  - family-names: Li
+    given-names: Shuaijie
+  - family-names: Mou
+    given-names: Yuheng
+  - family-names: Wang
+    given-names: Zhi
+  - family-names: Du
+    given-names: Chuang
+  - family-names: Cong
+    given-names: Zhiqi
+  - family-names: Wang
+    given-names: Lei
+version: 2.3.1
+date-released: 2026-07-14
+license: MIT
+keywords:
+  - protein engineering
+  - directed evolution
+  - active learning
+  - uncertainty calibration
+  - enzyme engineering

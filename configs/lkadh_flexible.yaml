@@ -1,0 +1,78 @@
+project_name: LKADH_MUSE_flexible
+positions: [96, 145, 153, 190]
+wild_type: SELY
+allowed_residues: ACDEFGHIKLMNPQRSTVWY
+structural_distances_angstrom: null
+strict_structural_proximity: false
+
+data:
+  variant_column: Variant
+  objective_column: ee
+  yield_column: Yield
+  duplicate_policy: error
+  objective_unit: percent
+
+model:
+  # Choices: MUSE, dnn_ensemble, gp, dkl,
+  #          random_forest, boosting_ensemble
+  surrogate: MUSE
+  ensemble_size: 5
+  seeds: [0, 1, 2, 3, 4]
+  d_model: 32
+  n_heads: 4
+  num_layers: 1
+  ff_dim: 64
+  dropout: 0.10
+  batch_size: 16
+  max_epochs: 500
+  patience: 50
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  huber_delta: 1.0
+  device: auto
+  inference_batch_size: 4096
+  cpu_threads: 4
+  dnn_hidden_dims: [64, 32]
+  dkl_hidden_dims: [64, 32]
+  dkl_latent_dim: 12
+  gp_kernel: rbf
+  gp_alpha: 0.0001
+  gp_restarts: 1
+  gp_cv_folds: 5
+  random_forest_estimators: 300
+  boosting_estimators: 200
+
+acquisition:
+  # Choices: MUSE, CALIBRATED_QD, GREEDY, UCB,
+  #          DIVERSITY_UCB, THOMPSON_SAMPLING, RANDOM
+  strategy: MUSE
+  alpha_mean: 0.50
+  beta_uncertainty: 0.30
+  gamma_phi: 0.20
+  epsilon: 1.0e-8
+  selected_per_round: 20
+  xi: 4.0
+  diversity_lambda: 0.25
+  redundancy_lambda: 0.15
+  thompson_seed: 0
+  random_seed: 0
+  # Original CALIBRATED_QD does not use Phi. Set >0 only for a deliberate hybrid.
+  qd_phi_weight: 0.0
+
+rounds:
+  1:
+    pool_name: global_exploration
+    candidate_csv: ../data/LKADH/candidate_pools/round_1_candidate_pool.csv
+    max_candidate_count: 200000
+  2:
+    pool_name: residue_family_accumulation
+    candidate_csv: ../data/LKADH/candidate_pools/round_2_candidate_pool.csv
+    max_candidate_count: 60000
+  3:
+    pool_name: enriched_family_exploitation
+    candidate_csv: ../data/LKADH/candidate_pools/round_3_candidate_pool.csv
+    max_candidate_count: 5000
+  4:
+    pool_name: local_family_refinement
+    candidate_csv: ../data/LKADH/candidate_pools/round_4_candidate_pool.csv
+    max_candidate_count: 12000

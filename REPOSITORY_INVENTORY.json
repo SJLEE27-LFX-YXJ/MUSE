@@ -1,0 +1,396 @@
+{
+  "release": "2.3.1",
+  "file_count": 78,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 157,
+      "sha256": "e6cc0f5a5434cfe2c35d9af6aaad3961fffc60ab1e383457bda699ea92cb3f3c"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "size_bytes": 816,
+      "sha256": "6d45484c164f681e2de578bfc33fe82d1e97503dd46f74e33d97020fe7a3cd33"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "size_bytes": 447,
+      "sha256": "b5556559033faf03f1ba0444fe7da9e968755baa60853b0bf21d24dc4eeb916a"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "size_bytes": 389,
+      "sha256": "ddf2e69cdde5c7bd8c2eed4eed60cc97e4fba28c478e74926333d677ab057ab9"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "size_bytes": 724,
+      "sha256": "1c1530c55dc0a045981c2b4acb613c2df4aee42fe047498fff581258303aae0c"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 581,
+      "sha256": "cfd04338245564cb4b36e77f6bf6e401a291ea083c774711a8fc42d6f19b034e"
+    },
+    {
+      "path": "CHANGELOG_FROM_MACEV5.md",
+      "size_bytes": 3118,
+      "sha256": "41d8f37e10b44febc2edb6ab4106b1c4a0148f8bdf366ce288a3c8c927d1f1d5"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 803,
+      "sha256": "cf852ee5a2426cb1a8a71c5316016d88e24190967a48e8452d6789e2e48657dc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 1036,
+      "sha256": "06633c558ab9f3b6e6a1289df37c7d979aa00e3f89a93b28aa59d4b8ef7bd7b8"
+    },
+    {
+      "path": "GITHUB_PUBLISHING.md",
+      "size_bytes": 1548,
+      "sha256": "5b1b1213a4361be14035f75ded3bd9e6020147e677389d612b86ecbee8bec821"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1074,
+      "sha256": "b772157badee1879f9deb3359c846cb91929ddcf7ee32b8b7da6519ea79b17ee"
+    },
+    {
+      "path": "MANIFEST.in",
+      "size_bytes": 361,
+      "sha256": "5ea4b6d82c2621fec4dad2d7e409e2a2cd9662e301759224c23f414a861b0c8a"
+    },
+    {
+      "path": "METHOD_ALIGNMENT.md",
+      "size_bytes": 2481,
+      "sha256": "745b1df734f1b5066df969951a04e48ec56d26de3c4917487b64e30ec8003408"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 10303,
+      "sha256": "acdb3beaa3370021692f57b74a4ffa66c7ed4383d8e46544f6c20483ee1f8b16"
+    },
+    {
+      "path": "RELEASE_CHECKLIST.md",
+      "size_bytes": 764,
+      "sha256": "5f6768d624b265a65cadba37c79fbc0a1705d0ffb6f3357f9b565e71650b9358"
+    },
+    {
+      "path": "SECURITY.md",
+      "size_bytes": 486,
+      "sha256": "65d868d591c76b51ae2446ce330a1fac4d1f5451a43cc86f8c655ce67929c1f3"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "size_bytes": 1242,
+      "sha256": "70a1cede20f2c61de26c565ce67033147f7285009e00361e1dfacaba0f940e55"
+    },
+    {
+      "path": "configs/demo_quick.yaml",
+      "size_bytes": 936,
+      "sha256": "188cb9cc9e7ef837c6afbc442ea5b94f5c7f094879fa2a8832dedad5cec31179"
+    },
+    {
+      "path": "configs/lkadh_candidate_pool_rules.yaml",
+      "size_bytes": 1856,
+      "sha256": "336928f8fa06f8443ededba943864e6c7eac5a7edc7a6b1fd170ebcc8f51cbb4"
+    },
+    {
+      "path": "configs/lkadh_flexible.yaml",
+      "size_bytes": 1988,
+      "sha256": "e035de8dd84e137201813715e6007fe6aaaf5afb73a32a9df3a286722e703af9"
+    },
+    {
+      "path": "configs/lkadh_muse.yaml",
+      "size_bytes": 2191,
+      "sha256": "ede6de79a57cc597a07cc59119ab0a32c98393360c2c4d6cdcb4764d3c2ac0d5"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/README.md",
+      "size_bytes": 1202,
+      "sha256": "b6230e50a83bdb7d0ceefefb2e483bb60acce1c445ab6a1e4405707ca0fb223f"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/candidate_pool_manifest.json",
+      "size_bytes": 2210,
+      "sha256": "56969d24beecae70461fa9f6c57d4beda8147fa475984b5616ad5f520f2f66f5"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/round_1_candidate_pool.csv",
+      "size_bytes": 7145784,
+      "sha256": "12553421aff68c2215980d48f580e1bfadbcfa3de90265389a10353de1979d9f"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/round_2_candidate_pool.csv",
+      "size_bytes": 2561737,
+      "sha256": "1edb3bcaa2d035c4075ae8bc2203d66fef1705cdc8f58656724b7d945f137a61"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/round_3_candidate_pool.csv",
+      "size_bytes": 96430,
+      "sha256": "5a9cfb68563aeb9a582ac940c7628746461ef669093778f33763b6330753cdb0"
+    },
+    {
+      "path": "data/LKADH/candidate_pools/round_4_candidate_pool.csv",
+      "size_bytes": 44743,
+      "sha256": "51b90edd73f1a3e6f0392543f9deccdfd4371d7d0703f0273610452a5e67f2cf"
+    },
+    {
+      "path": "data/LKADH/initial_experiments.csv",
+      "size_bytes": 1803,
+      "sha256": "63d53519e8d4de234763daae6db489a11e91e641d50a42b4d60246ac1fdd516a"
+    },
+    {
+      "path": "data/LKADH/wet_lab_results_template.csv",
+      "size_bytes": 24,
+      "sha256": "cec2ce3d4d81b824be4a8a50f3e7a437df2a982a925cb2f552d1acf74a3493be"
+    },
+    {
+      "path": "data/demo/training.csv",
+      "size_bytes": 121,
+      "sha256": "48dd309f7fb2c142e000e371b3b38d4190d9a83147a05bafa8e5f11e556b4ec6"
+    },
+    {
+      "path": "environment.yml",
+      "size_bytes": 212,
+      "sha256": "8dcbbdddfd7fc7501ce7810dcf8e2e348b6fc37e6f408726cd5a4fde87a2783e"
+    },
+    {
+      "path": "muse/__init__.py",
+      "size_bytes": 301,
+      "sha256": "bc02fe3aafac6f5b95347e23cb6980e0f48d4fc0409393edbfb99c3f1046f496"
+    },
+    {
+      "path": "muse/__main__.py",
+      "size_bytes": 79,
+      "sha256": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7"
+    },
+    {
+      "path": "muse/acquisition.py",
+      "size_bytes": 12449,
+      "sha256": "32670ef283e68ce3fa4f3f21c12497a9e982f6393804f306993b68a15a2f1929"
+    },
+    {
+      "path": "muse/candidate_space.py",
+      "size_bytes": 6940,
+      "sha256": "78d3764e4e72fbed770c7946f309109b0eb8d2c939ae36605614762f0d1ddcfd"
+    },
+    {
+      "path": "muse/cli.py",
+      "size_bytes": 2962,
+      "sha256": "20037e6dae1325fe7e019eca8f6f76679166febd519871c797541a0d986f4421"
+    },
+    {
+      "path": "muse/config.py",
+      "size_bytes": 11156,
+      "sha256": "747a3ae445752c3d95ead5a357a4cb1cb8b9a069c76ff299c852a02b13530af5"
+    },
+    {
+      "path": "muse/data.py",
+      "size_bytes": 3743,
+      "sha256": "09192e3e7537103de231d7b72caff6950dc9d431580caf4f8a0270d9447ba68c"
+    },
+    {
+      "path": "muse/descriptors.py",
+      "size_bytes": 5419,
+      "sha256": "033ca5cd22a2f69d0b83435f76e7de72dcc3f8978e696ad071d8bb02d9d7ce20"
+    },
+    {
+      "path": "muse/ensemble.py",
+      "size_bytes": 11063,
+      "sha256": "2053fdbeb5be9f8065017c0419e5b52de15893fdb21441bb8e77c436733dfe36"
+    },
+    {
+      "path": "muse/evaluation.py",
+      "size_bytes": 1740,
+      "sha256": "4d2275ed7946e3ea43997bcc12e006838db91e7cc1d35d7e53b4fad61e653cff"
+    },
+    {
+      "path": "muse/features.py",
+      "size_bytes": 1885,
+      "sha256": "d96bbbd0398b930d669c79572463422a4e5ee2b41718778399437a8f57dcb425"
+    },
+    {
+      "path": "muse/model.py",
+      "size_bytes": 5914,
+      "sha256": "100e77dcd85b4c84641e04420099fb993787062e6112753a6970885980295b6d"
+    },
+    {
+      "path": "muse/surrogates.py",
+      "size_bytes": 24382,
+      "sha256": "b050dd05a041d6c7c9ba786a2eeb8698f2f513ffe9c42ff830db182317927b96"
+    },
+    {
+      "path": "muse/workflow.py",
+      "size_bytes": 7416,
+      "sha256": "8a8a4d7b3a3098b81c3fa6abe64055098aab8e108da84b78896f077979932f94"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/LKADH_MUSE_all_80_recommendations.csv",
+      "size_bytes": 4902,
+      "sha256": "5c560d30f51e85a3823a2ebf340f16bc646f801f726631c0de09866529e7ab7c"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/LKADH_MUSE_round_summary.csv",
+      "size_bytes": 385,
+      "sha256": "a036ee1ec93d2ca2565e17fe1865d310ed9bcb8afa974a583a5abe27ef2dce78"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/README.md",
+      "size_bytes": 1726,
+      "sha256": "e3f3674fa369be494dc162b3558d3adbaff79470e1a68d4aa37898a3203e18de"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/provenance.json",
+      "size_bytes": 2042,
+      "sha256": "d29c3360fd2f7756c87269562c15c32342c6a2dc22d3937e15301559a49d34a6"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/rounds/round_1_MUSE_complete_results.csv",
+      "size_bytes": 1372,
+      "sha256": "f96508f0940cfb196a18910d91f30b6d6ca1845c38ae4fc9c594d9da72782011"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/rounds/round_2_MUSE_complete_results.csv",
+      "size_bytes": 1388,
+      "sha256": "b3b29c1065925ea0592bed5b92c73da5c36f91f8f8768560348e6084c1a21bc5"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/rounds/round_3_MUSE_complete_results.csv",
+      "size_bytes": 1385,
+      "sha256": "35fa328b75ed75f3107af7a86e749b8273f4207341f38a6785db3fcfb746085a"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/rounds/round_4_MUSE_complete_results.csv",
+      "size_bytes": 1381,
+      "sha256": "a94769cd0fef7d92d330de611524e87e587a880b03544589c89c19e61924afa3"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/training_initial_only.csv",
+      "size_bytes": 1921,
+      "sha256": "b539e126d6a59f2a4b98fedabf87c81e42bb839cd601f3a19fbca2161bcc3ba2"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/training_through_round_1.csv",
+      "size_bytes": 2621,
+      "sha256": "50ed25b2074dad4615ae15db950c3910ecbf470c6b6ccb2e8af77105aabe9cf4"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/training_through_round_2.csv",
+      "size_bytes": 3201,
+      "sha256": "7194c60e7968dc35d1b675fcb2595ca8f846deab828949a49e6e37841ebec974"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/training_through_round_3.csv",
+      "size_bytes": 3781,
+      "sha256": "b5e63ed56143369f20eff04ebcf1ad2e522d064653dc8491847a0878b366dd10"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/training_through_round_4.csv",
+      "size_bytes": 4361,
+      "sha256": "7784251b19e378381026fdd54d509b19ca7319aaaf406308b7442f590cf2a329"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/wet_lab_updates/round_1_experimental_results.csv",
+      "size_bytes": 357,
+      "sha256": "54340fd0ee8320ee24910a079077c95d87141977e7d871184d79bc9e45f07f3b"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/wet_lab_updates/round_2_experimental_results.csv",
+      "size_bytes": 357,
+      "sha256": "e9479db93d7280c70874329a3085e71335b186255144b17467044295ea923461"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/wet_lab_updates/round_3_experimental_results.csv",
+      "size_bytes": 357,
+      "sha256": "268b78ab8dbdd83b911edc1dd0ab8897a84a5d942611e28989ccc531f3176b63"
+    },
+    {
+      "path": "published_results/LKADH_MUSE_campaign/wet_lab_updates/round_4_experimental_results.csv",
+      "size_bytes": 357,
+      "sha256": "8c25ddeacf89891644d06df61a7135305a1d7ec8194e8a817034c0882af0134d"
+    },
+    {
+      "path": "pyproject.toml",
+      "size_bytes": 1202,
+      "sha256": "b44f988f9fdf15335ea85dfb9d96508a1b91bb18bfa8eac385413a29cc365218"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size_bytes": 34,
+      "sha256": "8636f9ab1a075be9f3039e2a6471837259c4f36b625bcaf7a3d9a1edd2419c6d"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 124,
+      "sha256": "97240c862b6d70a137822e262ca6e8d8a97324060eaccd74382ac9d3c8df0389"
+    },
+    {
+      "path": "run_muse.py",
+      "size_bytes": 83,
+      "sha256": "c8ed7aa702d543cea0a434d22cee29fdb8e6e46156c87b696031a8401a456a3c"
+    },
+    {
+      "path": "scripts/build_lkadh_candidate_pools.py",
+      "size_bytes": 3586,
+      "sha256": "b1195f65f31839febcbf5adcfb91df14946158e9a44e0e9950fc28f860fc2087"
+    },
+    {
+      "path": "scripts/run_demo_linux.sh",
+      "size_bytes": 190,
+      "sha256": "5f5ea84d5b9b73a46327aafc7afb3ff0f6bd7390c84f1fe1915bede62b5e0bf4"
+    },
+    {
+      "path": "scripts/run_demo_windows.bat",
+      "size_bytes": 159,
+      "sha256": "fbd00d4632f7401db91a9194726452a637ad516666ad6913d68810eb7cf6ab9e"
+    },
+    {
+      "path": "scripts/run_lkadh_gp_qd_windows.bat",
+      "size_bytes": 267,
+      "sha256": "c818c15f475a1b199a643ef743b57963ca28b556404cd9b88946c85a7c4a1017"
+    },
+    {
+      "path": "scripts/run_lkadh_round1_windows.bat",
+      "size_bytes": 179,
+      "sha256": "f35eabf476da5025572ccb20b41875718763feaba734f8c89893f4a276cc3603"
+    },
+    {
+      "path": "scripts/run_method_matrix.py",
+      "size_bytes": 2417,
+      "sha256": "f470442407f3d828000f410d952dcebb46411de22d31239fa54a4752c4fb7937"
+    },
+    {
+      "path": "tests/test_acquisition.py",
+      "size_bytes": 1878,
+      "sha256": "a071f1748a3870b50dc046582957893a9f94671b71d4eb36696616be4f8fec6e"
+    },
+    {
+      "path": "tests/test_candidate_space.py",
+      "size_bytes": 457,
+      "sha256": "dd69024e0f7367733fdc4b8ed3bfa2802060fcb37183cbe465af6858bebbc59f"
+    },
+    {
+      "path": "tests/test_descriptors.py",
+      "size_bytes": 429,
+      "sha256": "638b54c9f2af7e088337f6468c90469f1d041bcd054ed541d56ec79af56bb4f9"
+    },
+    {
+      "path": "tests/test_model.py",
+      "size_bytes": 551,
+      "sha256": "8cd797c0bc92e1d86a75431a20fbd56e98f043385de309008d1db436a9e24df2"
+    },
+    {
+      "path": "tests/test_round_candidate_pools.py",
+      "size_bytes": 1879,
+      "sha256": "c83895176578eb1cf0a56daacfeaa9735e746ee579bba94b0960a08e73c3fa24"
+    },
+    {
+      "path": "tests/test_surrogates.py",
+      "size_bytes": 1277,
+      "sha256": "d693c5167724ab386641b8edb84d175d4d39417d2a7e1410f69716ff48a4aae9"
+    }
+  ]
+}

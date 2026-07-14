@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem in MUSE
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem description
+      description: Describe what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include the command, configuration, and a minimal non-sensitive input example.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MUSE version
+      placeholder: 2.3.1
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: 3.11
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output
+      render: shell

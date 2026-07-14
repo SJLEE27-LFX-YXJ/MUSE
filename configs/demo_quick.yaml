@@ -1,0 +1,52 @@
+project_name: MUSE_quick_demo
+positions: [96, 145, 153, 190]
+wild_type: SELY
+allowed_residues:
+  - [S, R, M, L]
+  - [E, A, C]
+  - [L, W, C, P, D]
+  - [Y, F, T, S, H]
+structural_distances_angstrom: [8.0, 6.0, 5.0, 7.0]
+strict_structural_proximity: true
+
+data:
+  variant_column: Variant
+  objective_column: ee
+  yield_column: null
+  duplicate_policy: error
+  objective_unit: percent
+
+model:
+  surrogate: MUSE
+  ensemble_size: 2
+  seeds: [0, 1]
+  d_model: 16
+  n_heads: 4
+  num_layers: 1
+  ff_dim: 32
+  dropout: 0.10
+  batch_size: 8
+  max_epochs: 1
+  patience: 1
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  huber_delta: 1.0
+  device: cpu
+  inference_batch_size: 256
+  cpu_threads: 2
+
+acquisition:
+  strategy: MUSE
+  alpha_mean: 0.50
+  beta_uncertainty: 0.30
+  gamma_phi: 0.20
+  epsilon: 1.0e-8
+  selected_per_round: 5
+  xi: 4.0
+  diversity_lambda: 0.25
+  redundancy_lambda: 0.15
+  qd_phi_weight: 0.0
+
+rounds:
+  1:
+    pattern: "????"

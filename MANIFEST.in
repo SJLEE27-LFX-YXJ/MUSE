@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include CITATION.cff
+include METHOD_ALIGNMENT.md
+include VALIDATION_REPORT.md
+recursive-include configs *.yaml *.yml
+recursive-include data *.csv *.json *.md
+recursive-include published_results *.csv *.json *.md
+recursive-include scripts *.py *.sh *.bat
+recursive-include tests *.py
+recursive-include .github *.yml *.yaml *.md

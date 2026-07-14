@@ -1,0 +1,76 @@
+{
+  "framework": "MUSE",
+  "project": "LKADH",
+  "config": "lkadh_candidate_pool_rules.yaml",
+  "rounds": {
+    "1": {
+      "pool_name": "global_exploration",
+      "patterns": [
+        "????"
+      ],
+      "tested_records_available_before_round": 60,
+      "supervised_records_available_before_round": 59,
+      "candidate_count": 157757,
+      "campaign_candidates_covered": 20,
+      "campaign_candidates_missing": [],
+      "sha256": "12553421aff68c2215980d48f580e1bfadbcfa3de90265389a10353de1979d9f",
+      "file": "round_1_candidate_pool.csv"
+    },
+    "2": {
+      "pool_name": "residue_family_accumulation",
+      "patterns": [
+        "R???",
+        "E???",
+        "G???",
+        "H???",
+        "I???",
+        "F???"
+      ],
+      "tested_records_available_before_round": 80,
+      "supervised_records_available_before_round": 79,
+      "candidate_count": 47644,
+      "campaign_candidates_covered": 20,
+      "campaign_candidates_missing": [],
+      "sha256": "1edb3bcaa2d035c4075ae8bc2203d66fef1705cdc8f58656724b7d945f137a61",
+      "file": "round_2_candidate_pool.csv"
+    },
+    "3": {
+      "pool_name": "enriched_family_exploitation",
+      "patterns": [
+        "R??S",
+        "W??A",
+        "Y??A",
+        "T??A",
+        "P??A"
+      ],
+      "tested_records_available_before_round": 100,
+      "supervised_records_available_before_round": 99,
+      "candidate_count": 1805,
+      "campaign_candidates_covered": 20,
+      "campaign_candidates_missing": [],
+      "sha256": "5a9cfb68563aeb9a582ac940c7628746461ef669093778f33763b6330753cdb0",
+      "file": "round_3_candidate_pool.csv"
+    },
+    "4": {
+      "pool_name": "local_family_refinement",
+      "patterns": [
+        "R?A?",
+        "R?C?",
+        "M?PA",
+        "D?VQ",
+        "K?LW",
+        "A?GL",
+        "A?IL",
+        "A?FL",
+        "A?YL"
+      ],
+      "tested_records_available_before_round": 120,
+      "supervised_records_available_before_round": 119,
+      "candidate_count": 933,
+      "campaign_candidates_covered": 20,
+      "campaign_candidates_missing": [],
+      "sha256": "51b90edd73f1a3e6f0392543f9deccdfd4371d7d0703f0273610452a5e67f2cf",
+      "file": "round_4_candidate_pool.csv"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Round,Phase,Candidates_tested,Best_variant,Best_experimental_ee_percent,Hit_count_ee_gt_75,Hit_rate_percent,Cumulative_hit_count_ee_gt_75,Cumulative_candidates,Cumulative_hit_rate_percent
+1,Exploration,20,REMW,86.70,7,35.00,7,20,35.00
+2,Accumulation,20,RCMW,88.70,11,55.00,18,40,45.00
+3,Exploitation,20,RCCS,93.40,14,70.00,32,60,53.33
+4,Exploitation,20,RACS,99.00,18,90.00,50,80,62.50
